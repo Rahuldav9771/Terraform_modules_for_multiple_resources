@@ -9,7 +9,7 @@ module "virtual_network" {
     virtual_network = var.virtual_network
 }
 
-module "subnet" {
+module "subnet" { 
         depends_on = [module.virtual_network]
     source = "../../Modules/azurerm_subnet"
     subnet = var.subnet
